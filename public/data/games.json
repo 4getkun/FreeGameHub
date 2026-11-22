@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-20T00:17:33.624Z",
+  "updatedAt": "2026-11-22T23:13:22.690Z",
   "games": [
     {
       "id": "epic:d37f3694e7a04edb8347f3cb6320f9d3",
@@ -16,6 +16,23 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "絶え間ない不安と死の危険の気配が迫る『Alien: Isolation』で真の恐怖を味わおう。   CATHODE™エンジンを使用して制作。",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3830",
+      "title": "Free itch.io Games Bundle",
+      "titleEn": "Free itch.io Games Bundle",
+      "store": "itch",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/free-itch-io-games-bundle",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6ae264e50edb5.jpg",
+      "startAt": "2026-10-28T17:11:01.000Z",
+      "endAt": "2026-11-22T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 384,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim this bundle (worth $384) and download 116 games for free on itch.io! No strings attached!",
       "summaryJa": null
     },
     {
@@ -169,23 +186,6 @@
       "worthUsd": 4.99,
       "source": "gamerpower",
       "descriptionOrig": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3830",
-      "title": "Free itch.io Games Bundle",
-      "titleEn": "Free itch.io Games Bundle",
-      "store": "itch",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/free-itch-io-games-bundle",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6ae264e50edb5.jpg",
-      "startAt": "2026-10-28T17:11:01.000Z",
-      "endAt": "2026-11-22T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 384,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim this bundle (worth $384) and download 116 games for free on itch.io! No strings attached!",
       "summaryJa": null
     },
     {
