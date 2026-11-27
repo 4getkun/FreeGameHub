@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T16:22:02.919Z",
+  "updatedAt": "2026-11-27T01:28:18.999Z",
   "games": [
     {
       "id": "epic:0623017cf9f341efbe07557f46beb4e8",
@@ -30,7 +30,7 @@
       "endAt": "2026-12-03T16:00:00.000Z",
       "status": "active",
       "endApprox": false,
-      "worthUsd": null,
+      "worthUsd": 14.99,
       "source": "epic",
       "descriptionOrig": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
       "summaryJa": null
@@ -53,6 +53,40 @@
       "summaryJa": null
     },
     {
+      "id": "gamerpower:3858",
+      "title": "A Tiny Sticker Tale",
+      "titleEn": "A Tiny Sticker Tale",
+      "store": "other",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/a-tiny-sticker-tale-mobile-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b085c2f77be3.jpg",
+      "startAt": "2026-11-26T11:19:59.000Z",
+      "endAt": "2026-12-03T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 3.99,
+      "source": "gamerpower",
+      "descriptionOrig": "A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3856",
+      "title": "Firestone: Free $100 Welcome Gift",
+      "titleEn": "Firestone: Free $100 Welcome Gift",
+      "store": "epic",
+      "type": "dlc",
+      "url": "https://www.gamerpower.com/open/firestone-free-100-welcome-gift",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b08579a35b70.jpg",
+      "startAt": "2026-11-26T11:00:26.000Z",
+      "endAt": "2026-12-03T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 100,
+      "source": "gamerpower",
+      "descriptionOrig": "Log in to Firestone via Epic Games Store between November 26 and December 3 to claim your gift bundle. Each bundle unlocks 200 gems, 35 game tokens, 50 scrolls, 10 common chests and much more!",
+      "summaryJa": null
+    },
+    {
       "id": "gamerpower:3855",
       "title": "World of Warships: Black Friday",
       "titleEn": "World of Warships: Black Friday",
@@ -67,40 +101,6 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "New World of Warships players can unlock $300 worth of in-game rewards, including a Premium battleship, Premium Account time, Supercontainers and more.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3854",
-      "title": "Lonesome Village",
-      "titleEn": "Lonesome Village",
-      "store": "other",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/lonesome-village-mobile-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6aff20a09cb65.jpg",
-      "startAt": "2026-11-19T11:15:28.000Z",
-      "endAt": "2026-11-26T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 4.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Chants of Sennaar (Mobile version) is free until November 26 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3853",
-      "title": "Mark of the Deep",
-      "titleEn": "Mark of the Deep",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/mark-of-the-deep-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6aff1d0e4942d.jpg",
-      "startAt": "2026-11-19T11:00:14.000Z",
-      "endAt": "2026-11-26T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 19.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Score Mark of the Deep for free on Epic Games Store! Mark of the Deep is a pirate-themed adventure game with elements from Metroidvania and Souls-Like games.",
       "summaryJa": null
     },
     {
@@ -1733,6 +1733,40 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3854",
+      "title": "Lonesome Village",
+      "titleEn": "Lonesome Village",
+      "store": "other",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/lonesome-village-mobile-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6aff20a09cb65.jpg",
+      "startAt": "2026-11-19T11:15:28.000Z",
+      "endAt": "2026-11-26T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 4.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Chants of Sennaar (Mobile version) is free until November 26 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3853",
+      "title": "Mark of the Deep",
+      "titleEn": "Mark of the Deep",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/mark-of-the-deep-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6aff1d0e4942d.jpg",
+      "startAt": "2026-11-19T11:00:14.000Z",
+      "endAt": "2026-11-26T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 19.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Score Mark of the Deep for free on Epic Games Store! Mark of the Deep is a pirate-themed adventure game with elements from Metroidvania and Souls-Like games.",
       "summaryJa": null
     },
     {
