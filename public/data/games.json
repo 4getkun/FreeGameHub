@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T01:03:50.944Z",
+  "updatedAt": "2026-11-28T23:20:50.398Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -67,6 +67,23 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3864",
+      "title": "The Sims 4: Free Maker Packs",
+      "titleEn": "The Sims 4: Free Maker Packs",
+      "store": "other",
+      "type": "dlc",
+      "url": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b0b2d2319878.jpg",
+      "startAt": "2026-11-28T14:36:03.000Z",
+      "endAt": "2026-12-14T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": null,
+      "source": "gamerpower",
+      "descriptionOrig": "Get 8 weeks of free content in The Sims 4! From November 26 to January 14, log in to The Sims 4 each day to claim a free Maker Pack from the Marketplace (13 packs total). Don’t miss a day if you want to collect them all!",
       "summaryJa": null
     },
     {
