@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:20:50.398Z",
+  "updatedAt": "2026-11-29T05:32:02.510Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -181,7 +181,7 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6b0967296e680.jpg",
       "startAt": "2026-11-27T06:19:05.000Z",
       "endAt": "2026-11-28T23:59:00.000Z",
-      "status": "active",
+      "status": "ended",
       "endApprox": true,
       "worthUsd": 6.99,
       "source": "gamerpower",
