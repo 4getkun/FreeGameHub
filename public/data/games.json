@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:32:02.510Z",
+  "updatedAt": "2026-11-29T23:41:16.527Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -67,6 +67,23 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3865",
+      "title": "OUTBREAK BREAKER",
+      "titleEn": "OUTBREAK BREAKER",
+      "store": "itch",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b0c6dc1bd9f4.jpg",
+      "startAt": "2026-11-29T13:24:01.000Z",
+      "endAt": "2026-12-02T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 3.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
       "summaryJa": null
     },
     {
@@ -169,23 +186,6 @@
       "worthUsd": 17.99,
       "source": "gamerpower",
       "descriptionOrig": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3859",
-      "title": "Vertical Drop Heroes HD Steam Key",
-      "titleEn": "Vertical Drop Heroes HD Steam Key",
-      "store": "steam",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b0967296e680.jpg",
-      "startAt": "2026-11-27T06:19:05.000Z",
-      "endAt": "2026-11-28T23:59:00.000Z",
-      "status": "ended",
-      "endApprox": true,
-      "worthUsd": 6.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!",
       "summaryJa": null
     },
     {
@@ -1886,6 +1886,23 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3859",
+      "title": "Vertical Drop Heroes HD Steam Key",
+      "titleEn": "Vertical Drop Heroes HD Steam Key",
+      "store": "steam",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b0967296e680.jpg",
+      "startAt": "2026-11-27T06:19:05.000Z",
+      "endAt": "2026-11-28T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 6.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!",
       "summaryJa": null
     },
     {
