@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:41:16.527Z",
+  "updatedAt": "2026-11-30T06:04:37.483Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -458,23 +458,6 @@
       "worthUsd": 2.99,
       "source": "gamerpower",
       "descriptionOrig": "Claim your free RIDE 6 Welcome Bikes Pack (DLC) Steam Key and unlock three unique bikes. Please note the base game is required to enjoy this DLC content plus 10 ARP (Arena Reward Points).",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3783",
-      "title": "Aniimo Gift Pack Key",
-      "titleEn": "Aniimo Gift Pack Key",
-      "store": "other",
-      "type": "dlc",
-      "url": "https://www.gamerpower.com/open/aniimo-gift-pack-key-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/aniimo.jpg",
-      "startAt": "2026-09-17T12:57:35.000Z",
-      "endAt": "2026-10-30T23:59:00.000Z",
-      "status": "ended",
-      "endApprox": true,
-      "worthUsd": null,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim your free Aniimo Gift Pack Key and unlock 66,666 Credits, 6 Aniipod Pros, and 6 Growth Flowers. Please note that this giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP for free every day simply by logging into the website.",
       "summaryJa": null
     },
     {
