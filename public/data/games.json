@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:30:08.085Z",
+  "updatedAt": "2026-12-05T05:56:51.054Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -232,7 +232,7 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6b0a1024d09c7.jpg",
       "startAt": "2026-11-27T18:20:04.000Z",
       "endAt": "2026-12-04T23:59:00.000Z",
-      "status": "active",
+      "status": "ended",
       "endApprox": true,
       "worthUsd": 4.99,
       "source": "gamerpower",
@@ -283,7 +283,7 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6aff32359a14c.jpg",
       "startAt": "2026-11-19T12:30:29.000Z",
       "endAt": "2026-12-04T23:59:00.000Z",
-      "status": "active",
+      "status": "ended",
       "endApprox": true,
       "worthUsd": null,
       "source": "gamerpower",
