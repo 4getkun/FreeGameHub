@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:56:51.054Z",
+  "updatedAt": "2026-12-06T05:45:28.209Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -172,23 +172,6 @@
       "summaryJa": null
     },
     {
-      "id": "gamerpower:3866",
-      "title": "Overclocked: A History of Violence",
-      "titleEn": "Overclocked: A History of Violence",
-      "store": "gog",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b1025ea2cb90.jpg",
-      "startAt": "2026-12-02T09:06:34.000Z",
-      "endAt": "2026-12-05T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 14.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
-      "summaryJa": null
-    },
-    {
       "id": "gamerpower:3864",
       "title": "The Sims 4: Free Maker Packs",
       "titleEn": "The Sims 4: Free Maker Packs",
@@ -223,23 +206,6 @@
       "summaryJa": null
     },
     {
-      "id": "gamerpower:3862",
-      "title": "Ba Bị",
-      "titleEn": "Ba Bị",
-      "store": "itch",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/n-a",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b0a1024d09c7.jpg",
-      "startAt": "2026-11-27T18:20:04.000Z",
-      "endAt": "2026-12-04T23:59:00.000Z",
-      "status": "ended",
-      "endApprox": true,
-      "worthUsd": 4.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
-      "summaryJa": null
-    },
-    {
       "id": "gamerpower:3861",
       "title": "Rulebound",
       "titleEn": "Rulebound",
@@ -271,23 +237,6 @@
       "worthUsd": 0.99,
       "source": "gamerpower",
       "descriptionOrig": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3855",
-      "title": "World of Warships: Black Friday",
-      "titleEn": "World of Warships: Black Friday",
-      "store": "other",
-      "type": "dlc",
-      "url": "https://www.gamerpower.com/open/world-of-warships-black-friday-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6aff32359a14c.jpg",
-      "startAt": "2026-11-19T12:30:29.000Z",
-      "endAt": "2026-12-04T23:59:00.000Z",
-      "status": "ended",
-      "endApprox": true,
-      "worthUsd": null,
-      "source": "gamerpower",
-      "descriptionOrig": "New World of Warships players can unlock $300 worth of in-game rewards, including a Premium battleship, Premium Account time, Supercontainers and more.",
       "summaryJa": null
     },
     {
@@ -1852,6 +1801,57 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3866",
+      "title": "Overclocked: A History of Violence",
+      "titleEn": "Overclocked: A History of Violence",
+      "store": "gog",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b1025ea2cb90.jpg",
+      "startAt": "2026-12-02T09:06:34.000Z",
+      "endAt": "2026-12-05T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 14.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3862",
+      "title": "Ba Bị",
+      "titleEn": "Ba Bị",
+      "store": "itch",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/n-a",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b0a1024d09c7.jpg",
+      "startAt": "2026-11-27T18:20:04.000Z",
+      "endAt": "2026-12-04T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 4.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3855",
+      "title": "World of Warships: Black Friday",
+      "titleEn": "World of Warships: Black Friday",
+      "store": "other",
+      "type": "dlc",
+      "url": "https://www.gamerpower.com/open/world-of-warships-black-friday-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6aff32359a14c.jpg",
+      "startAt": "2026-11-19T12:30:29.000Z",
+      "endAt": "2026-12-04T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": null,
+      "source": "gamerpower",
+      "descriptionOrig": "New World of Warships players can unlock $300 worth of in-game rewards, including a Premium battleship, Premium Account time, Supercontainers and more.",
       "summaryJa": null
     },
     {
