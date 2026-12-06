@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:45:28.209Z",
+  "updatedAt": "2026-12-06T15:13:06.785Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -16,6 +16,40 @@
       "worthUsd": 29.99,
       "source": "gamerpower",
       "descriptionOrig": "The hunt for the magic sausage starts now! Download Sausage Hunter for free on IndieGala. Sausage Hunter is a 2D platformer with hand-drawn graphics and intriguing puzzles... plus a kitten and sausages, for some reason.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3872",
+      "title": "DUNK Playtest Steam Key",
+      "titleEn": "DUNK Playtest Steam Key",
+      "store": "steam",
+      "type": "beta",
+      "url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b11d0c39fa77.jpg",
+      "startAt": "2026-12-03T15:27:47.000Z",
+      "endAt": "2026-12-06T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": null,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim free DUNK Closed Playtest Steam Key and join the playtest until December 6.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3863",
+      "title": "Lonely in the Winter",
+      "titleEn": "Lonely in the Winter",
+      "store": "itch",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b0a113ba497d.jpg",
+      "startAt": "2026-11-27T18:24:43.000Z",
+      "endAt": "2026-12-06T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 2.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
       "summaryJa": null
     },
     {
@@ -50,23 +84,6 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "Mystery Game 1 - Holiday Sale 2026",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3872",
-      "title": "DUNK Playtest Steam Key",
-      "titleEn": "DUNK Playtest Steam Key",
-      "store": "steam",
-      "type": "beta",
-      "url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b11d0c39fa77.jpg",
-      "startAt": "2026-12-03T15:27:47.000Z",
-      "endAt": "2026-12-06T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": null,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim free DUNK Closed Playtest Steam Key and join the playtest until December 6.",
       "summaryJa": null
     },
     {
@@ -186,23 +203,6 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Get 8 weeks of free content in The Sims 4! From November 26 to January 14, log in to The Sims 4 each day to claim a free Maker Pack from the Marketplace (13 packs total). Don’t miss a day if you want to collect them all!",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3863",
-      "title": "Lonely in the Winter",
-      "titleEn": "Lonely in the Winter",
-      "store": "itch",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b0a113ba497d.jpg",
-      "startAt": "2026-11-27T18:24:43.000Z",
-      "endAt": "2026-12-06T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 2.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
       "summaryJa": null
     },
     {
