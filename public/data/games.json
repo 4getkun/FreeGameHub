@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:13:06.785Z",
+  "updatedAt": "2026-12-07T06:07:38.327Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -16,40 +16,6 @@
       "worthUsd": 29.99,
       "source": "gamerpower",
       "descriptionOrig": "The hunt for the magic sausage starts now! Download Sausage Hunter for free on IndieGala. Sausage Hunter is a 2D platformer with hand-drawn graphics and intriguing puzzles... plus a kitten and sausages, for some reason.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3872",
-      "title": "DUNK Playtest Steam Key",
-      "titleEn": "DUNK Playtest Steam Key",
-      "store": "steam",
-      "type": "beta",
-      "url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b11d0c39fa77.jpg",
-      "startAt": "2026-12-03T15:27:47.000Z",
-      "endAt": "2026-12-06T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": null,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim free DUNK Closed Playtest Steam Key and join the playtest until December 6.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3863",
-      "title": "Lonely in the Winter",
-      "titleEn": "Lonely in the Winter",
-      "store": "itch",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b0a113ba497d.jpg",
-      "startAt": "2026-11-27T18:24:43.000Z",
-      "endAt": "2026-12-06T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 2.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
       "summaryJa": null
     },
     {
@@ -1801,6 +1767,40 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3872",
+      "title": "DUNK Playtest Steam Key",
+      "titleEn": "DUNK Playtest Steam Key",
+      "store": "steam",
+      "type": "beta",
+      "url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b11d0c39fa77.jpg",
+      "startAt": "2026-12-03T15:27:47.000Z",
+      "endAt": "2026-12-06T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": null,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim free DUNK Closed Playtest Steam Key and join the playtest until December 6.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3863",
+      "title": "Lonely in the Winter",
+      "titleEn": "Lonely in the Winter",
+      "store": "itch",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b0a113ba497d.jpg",
+      "startAt": "2026-11-27T18:24:43.000Z",
+      "endAt": "2026-12-06T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 2.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
       "summaryJa": null
     },
     {
