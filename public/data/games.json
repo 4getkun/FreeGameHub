@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:14:04.504Z",
+  "updatedAt": "2026-12-08T17:39:12.308Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -50,6 +50,23 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab these NEW Genshin Impact: Primogems Codes before they expire and unlock several in-game items for Genshin Impact including Primogems, ora, Hero's Wit and much more!",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:1294",
+      "title": "Die Young",
+      "titleEn": "Die Young",
+      "store": "other",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/die-young",
+      "imageUrl": "https://www.gamerpower.com/offers/1/61aa6ac241369.jpg",
+      "startAt": "2026-12-03T13:09:24.000Z",
+      "endAt": null,
+      "status": "active",
+      "endApprox": false,
+      "worthUsd": 19.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
       "summaryJa": null
     },
     {
@@ -118,23 +135,6 @@
       "worthUsd": 8.99,
       "source": "gamerpower",
       "descriptionOrig": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:1294",
-      "title": "Die Young",
-      "titleEn": "Die Young",
-      "store": "other",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/die-young",
-      "imageUrl": "https://www.gamerpower.com/offers/1/61aa6ac241369.jpg",
-      "startAt": "2026-12-03T13:09:24.000Z",
-      "endAt": null,
-      "status": "active",
-      "endApprox": false,
-      "worthUsd": 19.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
       "summaryJa": null
     },
     {
