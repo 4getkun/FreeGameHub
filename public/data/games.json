@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:12:07.386Z",
+  "updatedAt": "2026-12-09T19:56:33.038Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -70,6 +70,23 @@
       "summaryJa": null
     },
     {
+      "id": "gamerpower:3398",
+      "title": "Bethesda Bundle",
+      "titleEn": "Bethesda Bundle",
+      "store": "other",
+      "type": "dlc",
+      "url": "https://www.gamerpower.com/open/bethesda-bundle-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6938dcde2d35c.jpg",
+      "startAt": "2025-12-09T21:37:18.000Z",
+      "endAt": "2026-12-09T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": null,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim your free Bethesda bundle and unlock in-game items for Fallout 76 and Starfield! This bundle includes the Vault 21 Jumpsuit and Joshua Tree for Fallout 76, along with the Battle-Hardened Beowulf weapon skin for Starfield.",
+      "summaryJa": null
+    },
+    {
       "id": "epic:72bd05148adb4e2cacb8b2efaa4c0297",
       "title": "Strange Antiquities",
       "titleEn": "Strange Antiquities",
@@ -101,6 +118,40 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "Mystery Game 1 - Holiday Sale 2026",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3875",
+      "title": "World of Tanks Holiday Ops Bonus Code",
+      "titleEn": "World of Tanks Holiday Ops Bonus Code",
+      "store": "other",
+      "type": "dlc",
+      "url": "https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b19a68fbbe18.jpg",
+      "startAt": "2026-12-09T14:05:51.000Z",
+      "endAt": "2027-01-11T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": null,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim your free World of Tanks Holiday Ops Bonus Code and unlock a Tier VIII British Premium heavy tank for 7 days! Plus more!",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:1302",
+      "title": "Call of Juarez: Gunslinger",
+      "titleEn": "Call of Juarez: Gunslinger",
+      "store": "steam",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+      "imageUrl": "https://www.gamerpower.com/offers/1/61b24798b4c85.jpg",
+      "startAt": "2026-12-09T13:10:38.000Z",
+      "endAt": "2026-12-11T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 14.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
       "summaryJa": null
     },
     {
@@ -832,23 +883,6 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Amazon Games is giving away the Mediterranean Wetsuit Outfit for Tomb Raider: Legacy of Atlantis. To claim it, simply sign up for an Amazon Games ID account and link it to your Steam, PlayStation Network, or Xbox account.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3398",
-      "title": "Bethesda Bundle",
-      "titleEn": "Bethesda Bundle",
-      "store": "other",
-      "type": "dlc",
-      "url": "https://www.gamerpower.com/open/bethesda-bundle-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6938dcde2d35c.jpg",
-      "startAt": "2025-12-09T21:37:18.000Z",
-      "endAt": "2026-12-09T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": null,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim your free Bethesda bundle and unlock in-game items for Fallout 76 and Starfield! This bundle includes the Vault 21 Jumpsuit and Joshua Tree for Fallout 76, along with the Battle-Hardened Beowulf weapon skin for Starfield.",
       "summaryJa": null
     },
     {
