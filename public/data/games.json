@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:56:33.038Z",
+  "updatedAt": "2026-12-10T12:55:27.342Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -70,23 +70,6 @@
       "summaryJa": null
     },
     {
-      "id": "gamerpower:3398",
-      "title": "Bethesda Bundle",
-      "titleEn": "Bethesda Bundle",
-      "store": "other",
-      "type": "dlc",
-      "url": "https://www.gamerpower.com/open/bethesda-bundle-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6938dcde2d35c.jpg",
-      "startAt": "2025-12-09T21:37:18.000Z",
-      "endAt": "2026-12-09T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": null,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim your free Bethesda bundle and unlock in-game items for Fallout 76 and Starfield! This bundle includes the Vault 21 Jumpsuit and Joshua Tree for Fallout 76, along with the Battle-Hardened Beowulf weapon skin for Starfield.",
-      "summaryJa": null
-    },
-    {
       "id": "epic:72bd05148adb4e2cacb8b2efaa4c0297",
       "title": "Strange Antiquities",
       "titleEn": "Strange Antiquities",
@@ -118,6 +101,57 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "Mystery Game 1 - Holiday Sale 2026",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3878",
+      "title": "TTPK",
+      "titleEn": "TTPK",
+      "store": "other",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
+      "startAt": "2026-12-09T21:16:57.000Z",
+      "endAt": "2026-12-22T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 2.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3877",
+      "title": "PInlody Midnight Gold",
+      "titleEn": "PInlody Midnight Gold",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b1a077733ee3.jpg",
+      "startAt": "2026-12-09T20:59:19.000Z",
+      "endAt": "2027-01-09T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 4.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3876",
+      "title": "Wondering Heart",
+      "titleEn": "Wondering Heart",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b1a056d75138.jpg",
+      "startAt": "2026-12-09T20:50:37.000Z",
+      "endAt": "2027-01-09T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 4.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
       "summaryJa": null
     },
     {
@@ -1818,6 +1852,23 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3398",
+      "title": "Bethesda Bundle",
+      "titleEn": "Bethesda Bundle",
+      "store": "other",
+      "type": "dlc",
+      "url": "https://www.gamerpower.com/open/bethesda-bundle-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6938dcde2d35c.jpg",
+      "startAt": "2025-12-09T21:37:18.000Z",
+      "endAt": "2026-12-09T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": null,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim your free Bethesda bundle and unlock in-game items for Fallout 76 and Starfield! This bundle includes the Vault 21 Jumpsuit and Joshua Tree for Fallout 76, along with the Battle-Hardened Beowulf weapon skin for Starfield.",
       "summaryJa": null
     },
     {
