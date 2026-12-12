@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:04:22.489Z",
+  "updatedAt": "2026-12-12T21:31:37.458Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -2430,40 +2430,6 @@
       "worthUsd": 100,
       "source": "gamerpower",
       "descriptionOrig": "All players who log into Idle Champions of the Forgotten Realms through the Epic Games Store until November 12th will receive Morte’s Champions, 32 Platinum Chest and more. This pack is worth over $100 USD and can be yours for FREE, just by logging in!",
-      "summaryJa": null
-    },
-    {
-      "id": "epic:a9748abde1c94b66aae5250bb9fc5503",
-      "title": "Idle Champions of the Forgotten Realms",
-      "titleEn": "Idle Champions of the Forgotten Realms",
-      "store": "epic",
-      "type": "game",
-      "url": "https://store.epicgames.com/ja/p/idle-champions-of-the-forgotten-realms",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/a53f91e55c6840018cb5de0b204f1ad9/idle-champions-of-the-forgotten-realms-1cv5z.jpg",
-      "startAt": "2026-11-05T16:00:00.000Z",
-      "endAt": "2026-11-12T16:00:00.000Z",
-      "status": "ended",
-      "endApprox": false,
-      "worthUsd": null,
-      "source": "epic",
-      "descriptionOrig": "『Idle Champions』は、『ダンジョンズ＆ドラゴンズ』公認の戦略・管理ビデオゲーム。小説、キャンペーンやテレビ番組に登場する象徴的なキャラクターを壮大な冒険に結集させています。",
-      "summaryJa": null
-    },
-    {
-      "id": "epic:3be0a0d8479946d78f60d90c9442a0b4",
-      "title": "Flotsam 漂流ガラクタウン",
-      "titleEn": "Flotsam",
-      "store": "epic",
-      "type": "game",
-      "url": "https://store.epicgames.com/ja/p/flotsam-266287",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/5c36b876e80d4285b9993947efeeaf2b/flotsam-1yczl.jpg",
-      "startAt": "2026-11-05T16:00:00.000Z",
-      "endAt": "2026-11-12T16:00:00.000Z",
-      "status": "ended",
-      "endApprox": false,
-      "worthUsd": 24.99,
-      "source": "epic",
-      "descriptionOrig": "浮遊ゴミタウン、サバイバルゲーム!海の上から使えるゴミをかき集めて、街をどんどん大きくしよう!カラフルなポストアポカリプス世界で生き延びろ!",
       "summaryJa": null
     }
   ]
