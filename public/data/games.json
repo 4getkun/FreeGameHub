@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:53:09.966Z",
+  "updatedAt": "2026-12-16T16:40:44.135Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -390,6 +390,23 @@
       "worthUsd": 4.99,
       "source": "gamerpower",
       "descriptionOrig": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3829",
+      "title": "MOLOKAUST",
+      "titleEn": "MOLOKAUST",
+      "store": "itch",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6ae25ef1a9917.jpg",
+      "startAt": "2026-10-28T16:45:37.000Z",
+      "endAt": "2026-12-20T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 10,
+      "source": "gamerpower",
+      "descriptionOrig": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
       "summaryJa": null
     },
     {
