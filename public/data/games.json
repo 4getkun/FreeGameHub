@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:28:27.287Z",
+  "updatedAt": "2026-12-16T01:53:09.966Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -104,6 +104,23 @@
       "summaryJa": null
     },
     {
+      "id": "gamerpower:3887",
+      "title": "Courier of the Dead",
+      "titleEn": "Courier of the Dead",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b21cfbee416f.jpg",
+      "startAt": "2026-12-15T18:42:05.000Z",
+      "endAt": "2027-01-03T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 6.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, so grab it before this route closes for good!",
+      "summaryJa": null
+    },
+    {
       "id": "gamerpower:3886",
       "title": "Bunnyhop",
       "titleEn": "Bunnyhop",
@@ -118,23 +135,6 @@
       "worthUsd": 4.99,
       "source": "gamerpower",
       "descriptionOrig": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 31, 2026, so don't let this one hop away!",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3843",
-      "title": "Letter Quest: Grimm's Journey Remastered Steam Key",
-      "titleEn": "Letter Quest: Grimm's Journey Remastered Steam Key",
-      "store": "steam",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6aeb27dbc0e38.jpg",
-      "startAt": "2026-12-14T09:06:46.000Z",
-      "endAt": "2026-12-15T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 6.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
       "summaryJa": null
     },
     {
@@ -1852,6 +1852,23 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3843",
+      "title": "Letter Quest: Grimm's Journey Remastered Steam Key",
+      "titleEn": "Letter Quest: Grimm's Journey Remastered Steam Key",
+      "store": "steam",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6aeb27dbc0e38.jpg",
+      "startAt": "2026-12-14T09:06:46.000Z",
+      "endAt": "2026-12-15T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 6.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
       "summaryJa": null
     },
     {
