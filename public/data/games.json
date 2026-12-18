@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:31:01.677Z",
+  "updatedAt": "2026-12-18T21:34:22.179Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -118,6 +118,40 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "Mystery Game 4 - Holiday Sale 2026",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3897",
+      "title": "HITMAN WOA: The Undying Pack",
+      "titleEn": "HITMAN WOA: The Undying Pack",
+      "store": "steam",
+      "type": "dlc",
+      "url": "https://www.gamerpower.com/open/hitman-woa-the-undying-pack-steam-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b2575b8896ee.jpg",
+      "startAt": "2026-12-18T13:07:39.000Z",
+      "endAt": "2026-12-19T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 4.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Agent 47 has a new contract, and it costs nothing. The Undying Pack (DLC) for HITMAN World of Assassination is free to keep on Steam until December 19. Unlock cosmetics inspired by The Undying Elusive Target and permanent access to The Oroborous, a three-level Arcade contract. Base game required.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3896",
+      "title": "Vampire Party",
+      "titleEn": "Vampire Party",
+      "store": "steam",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b256a77eb1bf.jpg",
+      "startAt": "2026-12-18T12:18:18.000Z",
+      "endAt": "2026-12-20T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 1.99,
+      "source": "gamerpower",
+      "descriptionOrig": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
       "summaryJa": null
     },
     {
