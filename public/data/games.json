@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:34:22.179Z",
+  "updatedAt": "2026-12-19T03:49:26.330Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -67,23 +67,6 @@
       "worthUsd": 19.99,
       "source": "gamerpower",
       "descriptionOrig": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3888",
-      "title": "My Time at Sandrock",
-      "titleEn": "My Time at Sandrock",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b24080c80934.jpg",
-      "startAt": "2026-12-17T11:06:42.000Z",
-      "endAt": "2026-12-18T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 39.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Pack your bags for the desert, Builder! My Time at Sandrock is free to keep on the Epic Games Store for just 24 hours as part of the holiday mystery games, so do not sleep on this one! My Time at Sandrock is sequel to My Time at Portia. Gather resources, craft machines, grow crops, befriend the locals, and defend Sandrock from monsters and sandstorms in this cozy life-sim RPG.",
       "summaryJa": null
     },
     {
@@ -2008,6 +1991,23 @@
       "summaryJa": null
     },
     {
+      "id": "gamerpower:3888",
+      "title": "My Time at Sandrock",
+      "titleEn": "My Time at Sandrock",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b24080c80934.jpg",
+      "startAt": "2026-12-17T11:06:42.000Z",
+      "endAt": "2026-12-18T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 39.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Pack your bags for the desert, Builder! My Time at Sandrock is free to keep on the Epic Games Store for just 24 hours as part of the holiday mystery games, so do not sleep on this one! My Time at Sandrock is sequel to My Time at Portia. Gather resources, craft machines, grow crops, befriend the locals, and defend Sandrock from monsters and sandstorms in this cozy life-sim RPG.",
+      "summaryJa": null
+    },
+    {
       "id": "epic:b5d4165634b946f2a40e5162a7b6288f",
       "title": "My Time at Sandrock",
       "titleEn": "My Time at Sandrock",
@@ -2634,23 +2634,6 @@
       "worthUsd": 14.99,
       "source": "epic",
       "descriptionOrig": "強力なユニットを戦略的に配置して、シナジーを得るローグライク・オートバトラー。\n目的は戦隊を率いて数々の敵に挑み、王国を解放すること。\n部隊の最適な組み合わせを見つけ、強力な魔法を編み出し、危険なモンスターと対決して、自軍を勝利に導こう！",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3851",
-      "title": "The Legend of California (Playtest) Steam Key",
-      "titleEn": "The Legend of California (Playtest) Steam Key",
-      "store": "steam",
-      "type": "beta",
-      "url": "https://www.gamerpower.com/open/the-legend-of-california-playtest-steam-key-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6af60c747ec99.jpg",
-      "startAt": "2026-11-12T13:59:00.000Z",
-      "endAt": "2026-11-18T23:59:00.000Z",
-      "status": "ended",
-      "endApprox": true,
-      "worthUsd": null,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim your free The Legend of California Closed Alpha Steam Key and join the closed alpha through November 18.",
       "summaryJa": null
     }
   ]
