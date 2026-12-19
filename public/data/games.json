@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:49:26.330Z",
+  "updatedAt": "2026-12-19T16:29:58.755Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -70,37 +70,54 @@
       "summaryJa": null
     },
     {
-      "id": "epic:7b086ec5e2da42aa95a0197c4bea79e2",
-      "title": "PlateUp!",
-      "titleEn": "PlateUp!",
-      "store": "epic",
-      "type": "other",
-      "url": "https://store.epicgames.com/ja/p/plateup-a99631",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
-      "startAt": "2026-12-18T16:00:00.000Z",
-      "endAt": "2026-12-19T16:00:00.000Z",
-      "status": "active",
-      "endApprox": false,
-      "worthUsd": null,
-      "source": "epic",
-      "descriptionOrig": "PlateUp!",
-      "summaryJa": null
-    },
-    {
-      "id": "epic:72467132b3e742c79481a79eaf6c9acc",
-      "title": "Mystery Game 4 - Holiday Sale 2026",
-      "titleEn": "Mystery Game 4 - Holiday Sale 2026",
+      "id": "epic:81a75596086e4f83892d91474be74590",
+      "title": "Mystery Game 5 - Holiday Sale 2026",
+      "titleEn": "Mystery Game 5 - Holiday Sale 2026",
       "store": "epic",
       "type": "other",
       "url": "https://store.epicgames.com/ja/p/[]",
       "imageUrl": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "startAt": "2026-12-19T16:00:00.000Z",
-      "endAt": "2026-12-20T16:00:00.000Z",
+      "startAt": "2026-12-20T16:00:00.000Z",
+      "endAt": "2026-12-21T16:00:00.000Z",
       "status": "upcoming",
       "endApprox": false,
       "worthUsd": null,
       "source": "epic",
-      "descriptionOrig": "Mystery Game 4 - Holiday Sale 2026",
+      "descriptionOrig": "Mystery Game 5 - Holiday Sale 2026",
+      "summaryJa": null
+    },
+    {
+      "id": "epic:72467132b3e742c79481a79eaf6c9acc",
+      "title": "1000xRESIST",
+      "titleEn": "1000xRESIST",
+      "store": "epic",
+      "type": "other",
+      "url": "https://store.epicgames.com/ja/p/1000xresist-fd0537",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+      "startAt": "2026-12-19T16:00:00.000Z",
+      "endAt": "2026-12-20T16:00:00.000Z",
+      "status": "active",
+      "endApprox": false,
+      "worthUsd": null,
+      "source": "epic",
+      "descriptionOrig": "1000xRESIST",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3898",
+      "title": "Town of illustive",
+      "titleEn": "Town of illustive",
+      "store": "other",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b26a318536cc.jpg",
+      "startAt": "2026-12-19T11:00:47.000Z",
+      "endAt": "2026-12-20T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 9.99,
+      "source": "gamerpower",
+      "descriptionOrig": "A town that only appears on Halloween night is waiting. Town of illustive is free to keep on STOVE until December 20. Play as Jenet, a transfer student who takes a dare and gets pulled into the town's legends in this mystery puzzle RPG.",
       "summaryJa": null
     },
     {
@@ -1991,6 +2008,23 @@
       "summaryJa": null
     },
     {
+      "id": "epic:7b086ec5e2da42aa95a0197c4bea79e2",
+      "title": "PlateUp!",
+      "titleEn": "PlateUp!",
+      "store": "epic",
+      "type": "other",
+      "url": "https://store.epicgames.com/ja/p/plateup-a99631",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+      "startAt": "2026-12-18T16:00:00.000Z",
+      "endAt": "2026-12-19T16:00:00.000Z",
+      "status": "ended",
+      "endApprox": false,
+      "worthUsd": null,
+      "source": "epic",
+      "descriptionOrig": "PlateUp!",
+      "summaryJa": null
+    },
+    {
       "id": "gamerpower:3888",
       "title": "My Time at Sandrock",
       "titleEn": "My Time at Sandrock",
@@ -2617,23 +2651,6 @@
       "worthUsd": 384,
       "source": "gamerpower",
       "descriptionOrig": "Claim this bundle (worth $384) and download 116 games for free on itch.io! No strings attached!",
-      "summaryJa": null
-    },
-    {
-      "id": "epic:9975548b6d404a94b8a9bdb34cad49e9",
-      "title": "Knightica",
-      "titleEn": "Knightica",
-      "store": "epic",
-      "type": "game",
-      "url": "https://store.epicgames.com/ja/p/knightica-3be45c",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-1nuxm.png",
-      "startAt": "2026-11-12T16:00:00.000Z",
-      "endAt": "2026-11-19T16:00:00.000Z",
-      "status": "ended",
-      "endApprox": false,
-      "worthUsd": 14.99,
-      "source": "epic",
-      "descriptionOrig": "強力なユニットを戦略的に配置して、シナジーを得るローグライク・オートバトラー。\n目的は戦隊を率いて数々の敵に挑み、王国を解放すること。\n部隊の最適な組み合わせを見つけ、強力な魔法を編み出し、危険なモンスターと対決して、自軍を勝利に導こう！",
       "summaryJa": null
     }
   ]
