@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:29:58.755Z",
+  "updatedAt": "2026-12-19T20:52:19.109Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -70,6 +70,40 @@
       "summaryJa": null
     },
     {
+      "id": "gamerpower:3895",
+      "title": "PlateUp!",
+      "titleEn": "PlateUp!",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b255922cf6b2.jpg",
+      "startAt": "2026-12-18T11:04:07.000Z",
+      "endAt": "2026-12-19T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 19.99,
+      "source": "gamerpower",
+      "descriptionOrig": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:2994",
+      "title": "Breathedge (Steam) Key",
+      "titleEn": "Breathedge (Steam) Key",
+      "store": "steam",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
+      "startAt": "2026-12-18T09:00:56.000Z",
+      "endAt": "2026-12-19T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 24.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
+      "summaryJa": null
+    },
+    {
       "id": "epic:81a75596086e4f83892d91474be74590",
       "title": "Mystery Game 5 - Holiday Sale 2026",
       "titleEn": "Mystery Game 5 - Holiday Sale 2026",
@@ -101,6 +135,23 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "1000xRESIST",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3899",
+      "title": "1000xRESIST",
+      "titleEn": "1000xRESIST",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b26ab3809a03.jpg",
+      "startAt": "2026-12-19T11:06:03.000Z",
+      "endAt": "2026-12-20T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 19.99,
+      "source": "gamerpower",
+      "descriptionOrig": "1000xRESIST is today's Epic mystery game, and it's free to keep for the next 24 hours. You play Watcher, serving the immortal ALLMOTHER in an underground society built after an alien disease wiped out humanity.",
       "summaryJa": null
     },
     {
@@ -155,23 +206,6 @@
       "summaryJa": null
     },
     {
-      "id": "gamerpower:3895",
-      "title": "PlateUp!",
-      "titleEn": "PlateUp!",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b255922cf6b2.jpg",
-      "startAt": "2026-12-18T11:04:07.000Z",
-      "endAt": "2026-12-19T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 19.99,
-      "source": "gamerpower",
-      "descriptionOrig": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
-      "summaryJa": null
-    },
-    {
       "id": "gamerpower:3894",
       "title": "Circle Empires",
       "titleEn": "Circle Empires",
@@ -186,23 +220,6 @@
       "worthUsd": 8.99,
       "source": "gamerpower",
       "descriptionOrig": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:2994",
-      "title": "Breathedge (Steam) Key",
-      "titleEn": "Breathedge (Steam) Key",
-      "store": "steam",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
-      "startAt": "2026-12-18T09:00:56.000Z",
-      "endAt": "2026-12-19T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 24.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
       "summaryJa": null
     },
     {
