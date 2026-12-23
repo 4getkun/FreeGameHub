@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:43:50.399Z",
+  "updatedAt": "2026-12-23T04:44:28.383Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -67,23 +67,6 @@
       "worthUsd": 19.99,
       "source": "gamerpower",
       "descriptionOrig": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3902",
-      "title": "Demonic Mahjong",
-      "titleEn": "Demonic Mahjong",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b294df24ad5d.jpg",
-      "startAt": "2026-12-21T11:05:13.000Z",
-      "endAt": "2026-12-22T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 16.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Mahjong, but make it roguelike! Demonic Mahjong is free on the Epic Games Store for 24 hours, so grab it before tomorrow. Build your hand tile by tile, stack spirit allies and relics and try to outscore the bosses waiting at the end of each run.",
       "summaryJa": null
     },
     {
@@ -334,7 +317,7 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
       "startAt": "2026-12-09T21:16:57.000Z",
       "endAt": "2026-12-22T23:59:00.000Z",
-      "status": "active",
+      "status": "ended",
       "endApprox": true,
       "worthUsd": 2.99,
       "source": "gamerpower",
@@ -1974,6 +1957,23 @@
       "summaryJa": null
     },
     {
+      "id": "gamerpower:3902",
+      "title": "Demonic Mahjong",
+      "titleEn": "Demonic Mahjong",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b294df24ad5d.jpg",
+      "startAt": "2026-12-21T11:05:13.000Z",
+      "endAt": "2026-12-22T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 16.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Mahjong, but make it roguelike! Demonic Mahjong is free on the Epic Games Store for 24 hours, so grab it before tomorrow. Build your hand tile by tile, stack spirit allies and relics and try to outscore the bosses waiting at the end of each run.",
+      "summaryJa": null
+    },
+    {
       "id": "epic:74af9838712c44f7a8c3fd70a42b8acb",
       "title": "Demonic Mahjong",
       "titleEn": "Demonic Mahjong",
@@ -2821,23 +2821,6 @@
       "worthUsd": 19.99,
       "source": "epic",
       "descriptionOrig": "『Mark of the Deep』は、緻密なストーリー展開と、高く評価されているメトロイドヴァニアやソウルライクゲームの要素を組み合わせた壮大な海賊アドベンチャーです。プレイヤーは海賊ルーキーとして、呪われた島の謎を解き明かし、行方不明の仲間たちを探し出す旅に出ることになります！",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3830",
-      "title": "Free itch.io Games Bundle",
-      "titleEn": "Free itch.io Games Bundle",
-      "store": "itch",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/free-itch-io-games-bundle",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6ae264e50edb5.jpg",
-      "startAt": "2026-10-28T17:11:01.000Z",
-      "endAt": "2026-11-22T23:59:00.000Z",
-      "status": "ended",
-      "endApprox": true,
-      "worthUsd": 384,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim this bundle (worth $384) and download 116 games for free on itch.io! No strings attached!",
       "summaryJa": null
     }
   ]
