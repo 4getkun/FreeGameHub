@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:33:25.415Z",
+  "updatedAt": "2026-12-24T04:50:22.116Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -84,23 +84,6 @@
       "worthUsd": 4.49,
       "source": "gamerpower",
       "descriptionOrig": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3906",
-      "title": "Dungeon Clawler",
-      "titleEn": "Dungeon Clawler",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2a9f4876bde.jpg",
-      "startAt": "2026-12-22T11:05:02.000Z",
-      "endAt": "2026-12-23T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 14.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Dungeon Clawler is free on the Epic Games Store for 24 hours, so grab it before the offer ends. Dungeon Clawler is a roguelike deckbuilder built around a claw machine. Fight through dungeons by grabbing your attacks and items with the claw and hoping the machine is feeling generous.",
       "summaryJa": null
     },
     {
@@ -322,23 +305,6 @@
       "worthUsd": 2.99,
       "source": "gamerpower",
       "descriptionOrig": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3878",
-      "title": "TTPK",
-      "titleEn": "TTPK",
-      "store": "other",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
-      "startAt": "2026-12-09T21:16:57.000Z",
-      "endAt": "2026-12-23T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 2.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
       "summaryJa": null
     },
     {
@@ -1971,6 +1937,40 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3906",
+      "title": "Dungeon Clawler",
+      "titleEn": "Dungeon Clawler",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b2a9f4876bde.jpg",
+      "startAt": "2026-12-22T11:05:02.000Z",
+      "endAt": "2026-12-23T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 14.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Dungeon Clawler is free on the Epic Games Store for 24 hours, so grab it before the offer ends. Dungeon Clawler is a roguelike deckbuilder built around a claw machine. Fight through dungeons by grabbing your attacks and items with the claw and hoping the machine is feeling generous.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3878",
+      "title": "TTPK",
+      "titleEn": "TTPK",
+      "store": "other",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
+      "startAt": "2026-12-09T21:16:57.000Z",
+      "endAt": "2026-12-23T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 2.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
       "summaryJa": null
     },
     {
