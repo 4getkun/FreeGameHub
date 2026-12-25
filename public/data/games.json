@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:28:40.669Z",
+  "updatedAt": "2026-12-25T04:35:54.101Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -84,40 +84,6 @@
       "worthUsd": 4.49,
       "source": "gamerpower",
       "descriptionOrig": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3907",
-      "title": "Fortune Seller",
-      "titleEn": "Fortune Seller",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2bf0e2338ad.jpg",
-      "startAt": "2026-12-23T11:04:56.000Z",
-      "endAt": "2026-12-24T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 6.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Fortune Seller is Epic's mystery game for today, and it's free to claim for the next 24 hours. You run a dusty antique shop with a mountain of debt and rent that rises every week. Miss a payment and the shop is done, so every sale counts.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3889",
-      "title": "The Dark Meadow",
-      "titleEn": "The Dark Meadow",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b24205b9fe591.jpg",
-      "startAt": "2026-12-17T12:48:11.000Z",
-      "endAt": "2026-12-24T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 5.99,
-      "source": "gamerpower",
-      "descriptionOrig": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
       "summaryJa": null
     },
     {
@@ -1971,6 +1937,40 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3907",
+      "title": "Fortune Seller",
+      "titleEn": "Fortune Seller",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b2bf0e2338ad.jpg",
+      "startAt": "2026-12-23T11:04:56.000Z",
+      "endAt": "2026-12-24T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 6.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Fortune Seller is Epic's mystery game for today, and it's free to claim for the next 24 hours. You run a dusty antique shop with a mountain of debt and rent that rises every week. Miss a payment and the shop is done, so every sale counts.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3889",
+      "title": "The Dark Meadow",
+      "titleEn": "The Dark Meadow",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b24205b9fe591.jpg",
+      "startAt": "2026-12-17T12:48:11.000Z",
+      "endAt": "2026-12-24T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 5.99,
+      "source": "gamerpower",
+      "descriptionOrig": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
       "summaryJa": null
     },
     {
