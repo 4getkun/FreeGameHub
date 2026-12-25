@@ -409,5 +409,29 @@ Games with free add-ons: Arknights: Endfield (Epic Special Bundle), Discord (Dis
       <category>game</category>
       <pubDate>Thu, 24 Dec 2026 11:06:26 GMT</pubDate>
     </item>
+    <item>
+      <title>[その他] DEATHLOOP</title>
+      <link>https://store.epicgames.com/ja/p/deathloop</link>
+      <guid isPermaLink="false">epic:b147a2be906141109b85a94b5a8d54e0@2026-12-25T16:00:00.000Z</guid>
+      <description>DEATHLOOP</description>
+      <category>other</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Seven Enchantments</title>
+      <link>https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway</link>
+      <guid isPermaLink="false">gamerpower:3915@2026-12-25T17:02:30.000Z</guid>
+      <description>Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt Entertainment.</description>
+      <category>game</category>
+      <pubDate>Fri, 25 Dec 2026 17:02:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>DEATHLOOP</title>
+      <link>https://www.gamerpower.com/open/deathloop-epic-games-giveaway</link>
+      <guid isPermaLink="false">gamerpower:3183@2026-12-25T11:01:00.000Z</guid>
+      <description>Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.</description>
+      <category>game</category>
+      <pubDate>Fri, 25 Dec 2026 11:01:00 GMT</pubDate>
+    </item>
   </channel>
 </rss>
