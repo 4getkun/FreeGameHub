@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:27:48.517Z",
+  "updatedAt": "2026-12-26T04:32:49.878Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -87,23 +87,6 @@
       "summaryJa": null
     },
     {
-      "id": "gamerpower:3908",
-      "title": "Sea of Stars: Sunset Edition",
-      "titleEn": "Sea of Stars: Sunset Edition",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2d42b0af04d.jpg",
-      "startAt": "2026-12-24T11:06:26.000Z",
-      "endAt": "2026-12-25T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 34.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Sea of Stars: Sunset Edition is free on the Epic Games Store for 24 hours, so grab it and keep it in your library. Sea of Stars: Sunset Edition brings you a turn-based RPG inspired by the classics, following two Children of the Solstice as they combine sun and moon magic against the Fleshmancer's creations.",
-      "summaryJa": null
-    },
-    {
       "id": "gamerpower:3316",
       "title": "Leaper",
       "titleEn": "Leaper",
@@ -152,6 +135,40 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "Mystery Game 11 - Holiday Sale 2026",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3555",
+      "title": "Together After Dark",
+      "titleEn": "Together After Dark",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/69cafab460c8e.jpg",
+      "startAt": "2026-12-25T21:16:39.000Z",
+      "endAt": "2027-01-02T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 2.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it out!",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3916",
+      "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box",
+      "titleEn": "Path of Exile 2: Conquerors of Wraeclast Mystery Box",
+      "store": "epic",
+      "type": "dlc",
+      "url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b2f1005a7835.jpg",
+      "startAt": "2026-12-25T19:57:38.000Z",
+      "endAt": "2027-01-08T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": null,
+      "source": "gamerpower",
+      "descriptionOrig": "Path of Exile 2 players can grab a free Conquerors of Wraeclast Mystery Box, normally 50 points. One per account, and only for accounts created before December 24, 2026. Open the in-game shop to trigger it and the box lands in your Microtransaction Stash.",
       "summaryJa": null
     },
     {
@@ -249,7 +266,7 @@
       "imageUrl": "https://www.gamerpower.com/offers/1/694d5a27e244c.jpg",
       "startAt": "2026-12-25T09:07:06.000Z",
       "endAt": "2026-12-25T23:59:00.000Z",
-      "status": "active",
+      "status": "ended",
       "endApprox": true,
       "worthUsd": 5.99,
       "source": "gamerpower",
@@ -356,23 +373,6 @@
       "worthUsd": 1.99,
       "source": "gamerpower",
       "descriptionOrig": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3765",
-      "title": "Poubelle City",
-      "titleEn": "Poubelle City",
-      "store": "itch",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6a9990ba771d1.jpg",
-      "startAt": "2026-12-23T11:22:34.000Z",
-      "endAt": "2026-12-25T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 3.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Download Poubelle City for free via Itch.io! Poubelle City is a 2d narrative adventure game with funny characters.",
       "summaryJa": null
     },
     {
@@ -2260,6 +2260,40 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3908",
+      "title": "Sea of Stars: Sunset Edition",
+      "titleEn": "Sea of Stars: Sunset Edition",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b2d42b0af04d.jpg",
+      "startAt": "2026-12-24T11:06:26.000Z",
+      "endAt": "2026-12-25T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 34.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Sea of Stars: Sunset Edition is free on the Epic Games Store for 24 hours, so grab it and keep it in your library. Sea of Stars: Sunset Edition brings you a turn-based RPG inspired by the classics, following two Children of the Solstice as they combine sun and moon magic against the Fleshmancer's creations.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3765",
+      "title": "Poubelle City",
+      "titleEn": "Poubelle City",
+      "store": "itch",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6a9990ba771d1.jpg",
+      "startAt": "2026-12-23T11:22:34.000Z",
+      "endAt": "2026-12-25T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 3.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Download Poubelle City for free via Itch.io! Poubelle City is a 2d narrative adventure game with funny characters.",
       "summaryJa": null
     },
     {
