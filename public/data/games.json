@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:22:31.502Z",
+  "updatedAt": "2026-12-27T04:14:46.494Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -101,23 +101,6 @@
       "worthUsd": 4.99,
       "source": "gamerpower",
       "descriptionOrig": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3183",
-      "title": "DEATHLOOP",
-      "titleEn": "DEATHLOOP",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6841b32328955.jpg",
-      "startAt": "2026-12-25T11:01:00.000Z",
-      "endAt": "2026-12-26T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 59.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
       "summaryJa": null
     },
     {
@@ -2263,6 +2246,23 @@
       "summaryJa": null
     },
     {
+      "id": "gamerpower:3183",
+      "title": "DEATHLOOP",
+      "titleEn": "DEATHLOOP",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6841b32328955.jpg",
+      "startAt": "2026-12-25T11:01:00.000Z",
+      "endAt": "2026-12-26T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 59.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
+      "summaryJa": null
+    },
+    {
       "id": "epic:b147a2be906141109b85a94b5a8d54e0",
       "title": "DEATHLOOP",
       "titleEn": "DEATHLOOP",
@@ -3246,40 +3246,6 @@
       "worthUsd": 6.99,
       "source": "gamerpower",
       "descriptionOrig": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3854",
-      "title": "Lonesome Village",
-      "titleEn": "Lonesome Village",
-      "store": "other",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/lonesome-village-mobile-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6aff20a09cb65.jpg",
-      "startAt": "2026-11-19T11:15:28.000Z",
-      "endAt": "2026-11-26T23:59:00.000Z",
-      "status": "ended",
-      "endApprox": true,
-      "worthUsd": 4.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Chants of Sennaar (Mobile version) is free until November 26 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-      "summaryJa": null
-    },
-    {
-      "id": "gamerpower:3853",
-      "title": "Mark of the Deep",
-      "titleEn": "Mark of the Deep",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/mark-of-the-deep-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6aff1d0e4942d.jpg",
-      "startAt": "2026-11-19T11:00:14.000Z",
-      "endAt": "2026-11-26T23:59:00.000Z",
-      "status": "ended",
-      "endApprox": true,
-      "worthUsd": 19.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Score Mark of the Deep for free on Epic Games Store! Mark of the Deep is a pirate-themed adventure game with elements from Metroidvania and Souls-Like games.",
       "summaryJa": null
     }
   ]
