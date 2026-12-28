@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:52:19.928Z",
+  "updatedAt": "2026-12-28T04:43:38.404Z",
   "games": [
     {
       "id": "gamerpower:3322",
@@ -104,23 +104,6 @@
       "summaryJa": null
     },
     {
-      "id": "gamerpower:3917",
-      "title": "UNBEATABLE",
-      "titleEn": "UNBEATABLE",
-      "store": "epic",
-      "type": "game",
-      "url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1/6b2fe5aef27a2.jpg",
-      "startAt": "2026-12-26T11:06:33.000Z",
-      "endAt": "2026-12-27T23:59:00.000Z",
-      "status": "active",
-      "endApprox": true,
-      "worthUsd": 27.99,
-      "source": "gamerpower",
-      "descriptionOrig": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style world between gigs. Claim it before December 27 and it's yours to keep.",
-      "summaryJa": null
-    },
-    {
       "id": "epic:c44e9c5a41fd409baca8acb28887ecd8",
       "title": "Monument Valley 3",
       "titleEn": "Monument Valley 3",
@@ -152,6 +135,23 @@
       "worthUsd": null,
       "source": "epic",
       "descriptionOrig": "Mystery Game 13 - Holiday Sale 2026",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3919",
+      "title": "Two Skateboards Driving Simulator",
+      "titleEn": "Two Skateboards Driving Simulator",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b319c067c7f12.jpg",
+      "startAt": "2026-12-27T18:24:52.000Z",
+      "endAt": "2027-01-10T23:59:00.000Z",
+      "status": "active",
+      "endApprox": true,
+      "worthUsd": 1.79,
+      "source": "gamerpower",
+      "descriptionOrig": "Two Skateboards Driving Simulator is free on the Epic Games Store right now. Yes, you drive two skateboards at once — a small little driving sim that's exactly as chaotic as it sounds. Claim it before January 10, 2027 and it's yours to keep.",
       "summaryJa": null
     },
     {
@@ -2260,6 +2260,23 @@
       "worthUsd": null,
       "source": "gamerpower",
       "descriptionOrig": "Grab this Horsch Agrovation DLC Code for Farming Simulator 2017. On the Farming Simulator 2017 page, just paste the following key code into the field provided: 143208267411\r\n\r\nYou will receive a link to the Horsch Agrovation DLC released during Agritechnica event. It is a 1.1GB download that gives you a .exe file.",
+      "summaryJa": null
+    },
+    {
+      "id": "gamerpower:3917",
+      "title": "UNBEATABLE",
+      "titleEn": "UNBEATABLE",
+      "store": "epic",
+      "type": "game",
+      "url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1/6b2fe5aef27a2.jpg",
+      "startAt": "2026-12-26T11:06:33.000Z",
+      "endAt": "2026-12-27T23:59:00.000Z",
+      "status": "ended",
+      "endApprox": true,
+      "worthUsd": 27.99,
+      "source": "gamerpower",
+      "descriptionOrig": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style world between gigs. Claim it before December 27 and it's yours to keep.",
       "summaryJa": null
     },
     {
